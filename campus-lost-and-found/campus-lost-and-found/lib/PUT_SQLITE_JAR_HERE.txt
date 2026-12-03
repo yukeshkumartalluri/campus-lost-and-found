@@ -1,0 +1,7 @@
+Place the SQLite JDBC driver jar in this folder, e.g. sqlite-jdbc-3.46.1.3.jar
+
+Download: https://github.com/xerial/sqlite-jdbc/releases
+   or     https://repo1.maven.org/maven2/org/xerial/sqlite-jdbc/3.46.1.3/sqlite-jdbc-3.46.1.3.jar
+
+With the jar present, the app uses the SQLite database data/lostfound.db (JDBC).
+Without it, the app falls back to CSV files in data/ so it still runs.
